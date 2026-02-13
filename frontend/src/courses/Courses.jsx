@@ -2,13 +2,13 @@ import React from "react";
 import Navbar from "../components/Navbar";
 import Course from "../components/Course";
 import Footer from "../components/Footer";
-import list from "../../public/list.json"
+
 
 function Courses() {
   return (
     <>
       <Navbar />
-      <div className="min-h-screen">
+      <div className="min-h-screen bg-base-100 dark:bg-slate-900">
         <Course />
       </div>
       <Footer />
